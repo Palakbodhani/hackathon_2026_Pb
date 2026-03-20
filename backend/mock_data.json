@@ -1,0 +1,33 @@
+{
+  "recipe_mock": {
+    "type": "shopping_list",
+    "shopping_list": {
+      "items": [
+        {
+          "original_ingredient": "1 tsp salt",
+          "healthy_alternative": "1 tsp potassium-based salt substitute or herb blend",
+          "reasoning": "Reduces sodium intake which is crucial for managing hypertension."
+        },
+        {
+          "original_ingredient": "1/2 cup butter",
+          "healthy_alternative": "1/2 cup olive oil or avocado spread",
+          "reasoning": "Replaces saturated fats with heart-healthy monounsaturated fats."
+        },
+        {
+          "original_ingredient": "1 cup sugar",
+          "healthy_alternative": "1/2 cup stevia or monk fruit sweetener",
+          "reasoning": "Lowers glycemic index for better blood sugar control."
+        }
+      ]
+    }
+  },
+  "photo_mock": {
+    "type": "identity_card",
+    "identity_card": {
+       "who": "A newlywed couple (likely Dadi and Dada) wearing traditional Indian wedding attire (Sherwani and Lehanga).",
+       "where": "A ceremonial Mandap or wedding hall in India.",
+       "when": "Likely the 1960s based on the photographic style, fashion, and film quality.",
+       "context": "This photo captures the wedding day, a significant milestone. It's beautiful to see the heritage."
+    }
+  }
+}

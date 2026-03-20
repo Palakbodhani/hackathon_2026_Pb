@@ -1,0 +1,51 @@
+:root {
+  --primary-blue: #003366;
+  --white: #ffffff;
+  --text-color: #000000;
+  --bg-color: #ffffff;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--white);
+  color: var(--primary-blue);
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+h1, h2, h3 {
+  color: var(--primary-blue);
+}
+
+button {
+  font-size: 24px;
+  background-color: var(--primary-blue);
+  color: var(--white);
+  border: 4px solid var(--primary-blue);
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--white);
+  color: var(--primary-blue);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+input[type="file"] {
+  font-size: 24px;
+}
+
+input[type="checkbox"], input[type="radio"] {
+  transform: scale(2);
+  margin: 10px;
+  accent-color: var(--primary-blue);
+}

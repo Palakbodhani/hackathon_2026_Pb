@@ -1,0 +1,11 @@
+{
+  "name": "hackathon-backend",
+  "version": "1.0.0",
+  "description": "Dadi's Digital Lens Bridge",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {}
+}
